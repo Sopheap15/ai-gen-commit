@@ -90,7 +90,7 @@ Get API Keys from one of the these providers and export them to use a remote mod
     if not provider.model:
         print(
             f"""
-❌ No model name set for the provider: {provider.name}
+No model name set for the provider: {provider.name}
 
 Set model name using:
     export AI_COMMIT_MODEL=<model-from-provider>
